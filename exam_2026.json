@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "examYear": 2026,
+  "status": "draft_reference_not_certified",
+  "notes": "ВПР 4–8: баллы из загруженных сборников, ожидают сверки с оригиналами; авторские тренажёры не являются официальными КИМ.",
+  "exams": [
+    {
+      "id": "oge",
+      "title": "ОГЭ",
+      "taskCount": 25,
+      "parts": [
+        {
+          "taskCount": 19
+        },
+        {
+          "taskCount": 6
+        }
+      ],
+      "maxRawScore": 31,
+      "source": "https://doc.fipi.ru/oge/demoversii-specifikacii-kodifikatory/2026/ma_9_2026.zip",
+      "backup": "https://4ege.ru/gia-matematika/76047-demoversija-oge-2026-po-matematike.html",
+      "scoreStatus": "reference_text",
+      "totalTimeMinutes": 235
+    },
+    {
+      "id": "ege-base",
+      "title": "ЕГЭ база",
+      "taskCount": 21,
+      "parts": [
+        {
+          "taskCount": 21,
+          "timeMinutes": 180
+        }
+      ],
+      "maxRawScore": 21,
+      "source": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+      "backup": "https://4ege.ru/matematika/76070-demoversii-ege-2026-po-matematike.html",
+      "scoreStatus": "reference_text",
+      "totalTimeMinutes": 180
+    },
+    {
+      "id": "ege-profile",
+      "title": "ЕГЭ профиль",
+      "taskCount": 19,
+      "parts": [
+        {
+          "taskCount": 12
+        },
+        {
+          "taskCount": 7
+        }
+      ],
+      "maxRawScore": 32,
+      "source": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/ma_11_2026.zip",
+      "backup": "https://4ege.ru/matematika/76070-demoversii-ege-2026-po-matematike.html",
+      "scoreStatus": "reference_text",
+      "totalTimeMinutes": 235
+    },
+    {
+      "id": "vpr-4",
+      "title": "ВПР 4",
+      "taskCount": 11,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 18,
+      "source": "https://vpr-ege.ru/z6/vpr2026-4kl-ma-opisanie.pdf",
+      "backup": "https://vpr-ege.ru/z6/vpr2026-4kl-ma-demo.pdf",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 45,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    },
+    {
+      "id": "vpr-5",
+      "title": "ВПР 5",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 6,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 24,
+      "source": "https://vpr-ege.ru/z6/vpr2026-5kl-ma-opisanie.pdf",
+      "backup": "https://www.vpr-ege.ru/vpr/5-klass/matematika/3121-demoversiya-vpr-2026-po-matematike-dlya-5-klassa",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    },
+    {
+      "id": "vpr-6",
+      "title": "ВПР 6",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 6,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 24,
+      "source": "https://vpr-ege.ru/z6/vpr2026-6kl-ma-opisanie.pdf",
+      "backup": "https://vpr-ege.ru/z6/vpr2026-6kl-ma-demo.pdf",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    },
+    {
+      "id": "vpr-7",
+      "title": "ВПР 7 база",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 6,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 25,
+      "source": "https://vpr-ege.ru/z6/vpr2026-7kl-ma-opisanie.pdf",
+      "backup": "https://edu.tatar.ru/upload/storage/org268/files/VPR_MA-7_DEMO_%28B%29_2026.pdf",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    },
+    {
+      "id": "vpr-8",
+      "title": "ВПР 8 база",
+      "taskCount": 18,
+      "parts": [
+        {
+          "taskCount": 12,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 6,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 24,
+      "source": "https://100ballnik.com/wp-content/uploads/2025/08/VPR_MA-8_Opisanie_B_2026.pdf",
+      "backup": "https://edu.tatar.ru/upload/storage/org268/files/VPR_MA-8_DEMO_%28B%29_2026.pdf",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    },
+    {
+      "id": "vpr-10",
+      "title": "ВПР 10",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 12,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 5,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 22,
+      "source": "https://vpr-ege.ru/z6/vpr2026-10kl-ma-opisanie.pdf",
+      "backup": "https://tolkoexamen.ru/wp-content/uploads/2025/08/VPR_MA-10_DEMO_2026.pdf",
+      "scoreStatus": "reference_text",
+      "recommendedGradeRanges": [
+        {
+          "grade": 2,
+          "min": 0,
+          "max": 5
+        },
+        {
+          "grade": 3,
+          "min": 6,
+          "max": 11
+        },
+        {
+          "grade": 4,
+          "min": 12,
+          "max": 17
+        },
+        {
+          "grade": 5,
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер"
+    }
+  ]
+}
