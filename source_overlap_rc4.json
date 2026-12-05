@@ -1,0 +1,130 @@
+[
+  {
+    "file": "200 знаменитых головоломок мира [1999] Дьюдени Г.Э.pdf",
+    "pages": 353,
+    "text_pages": 0,
+    "tokens": 0,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "5 класс 2 часть .pdf",
+    "pages": 50,
+    "text_pages": 50,
+    "tokens": 4213,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "6 класс .pdf",
+    "pages": 36,
+    "text_pages": 36,
+    "tokens": 2768,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "6 класс 2 часть .pdf",
+    "pages": 60,
+    "text_pages": 60,
+    "tokens": 4866,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "7 класс .pdf",
+    "pages": 36,
+    "text_pages": 36,
+    "tokens": 4514,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "7 класс 2 часть .pdf",
+    "pages": 60,
+    "text_pages": 60,
+    "tokens": 4774,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "8 класс .pdf",
+    "pages": 36,
+    "text_pages": 36,
+    "tokens": 2480,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "8 класс 2 часть .pdf",
+    "pages": 66,
+    "text_pages": 66,
+    "tokens": 5420,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "spravochnik_shkol\"nika_po_matematike_5-11_klass.pdf",
+    "pages": 678,
+    "text_pages": 670,
+    "tokens": 25389,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "ВПР 5 класс .pdf",
+    "pages": 30,
+    "text_pages": 30,
+    "tokens": 2004,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "ЕГЭ ПРОФИЛЬ.pdf",
+    "pages": 20,
+    "text_pages": 20,
+    "tokens": 5572,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "ЕГЭ база.pdf",
+    "pages": 40,
+    "text_pages": 40,
+    "tokens": 6900,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "ОГЭ.pdf",
+    "pages": 35,
+    "text_pages": 35,
+    "tokens": 4742,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "Объединенный файл .pdf",
+    "pages": 48,
+    "text_pages": 48,
+    "tokens": 4713,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "ПРАВИЛА-ПО-МАТЕМАТИКЕ-для-начальной-школы.pdf",
+    "pages": 31,
+    "text_pages": 31,
+    "tokens": 4182,
+    "matching_windows": 0,
+    "examples": []
+  },
+  {
+    "file": "Удивительные математические головоломки [2003] Харт-Дэвис А.pdf",
+    "pages": 97,
+    "text_pages": 0,
+    "tokens": 0,
+    "matching_windows": 0,
+    "examples": []
+  }
+]

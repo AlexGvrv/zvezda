@@ -137,3 +137,6 @@
 - ВПР 10 (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-10-opisanie.pdf
 
 Сверка ФРП и выборочных страниц: source_review_rc1.json.
+
+## RC4 — правовая редакция
+Исторические упоминания Qwen 3B не являются действующей конфигурацией. RC4 использует Qwen2.5 1.5B Apache 2.0 только в отдельном взрослом тесте. Извлечения ФРП заменены указателями; оригинальные PDF не распространяются. См. THIRD_PARTY_NOTICES.md и LEGAL_REVIEW_RC4.md.
