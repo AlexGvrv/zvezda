@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.9.7',CACHE='zvezda-app-'+VERSION;
+const VERSION='1.0.0-rc.2',PREFIX='zvezda-app-'+encodeURIComponent(self.registration.scope)+'-',CACHE=PREFIX+VERSION;
 const CORE=['index.html','manifest.json','icon-192.png','icon-512.png'];
 const AUX=['curriculum_2025.json','exam_2026.json','source_index.json','knowledge_091.json','difficulty_091.json','dependencies_095.json'];
 const url=p=>new URL(p,self.registration.scope).href;
@@ -10,10 +10,10 @@ self.addEventListener('install',e=>e.waitUntil((async()=>{
     const responses=await Promise.all(CORE.map(async p=>{const r=await fetch(url(p),{cache:'reload'});if(!r.ok||r.redirected)throw Error('Missing '+p);if(p==='index.html'&&!(await r.clone().text()).includes('<meta name="zvezda-release" content="'+VERSION+'">'))throw Error('Release mismatch');return [url(p),r]}));
     await Promise.all(responses.map(([u,r])=>cache.put(u,r)));
   }catch(err){await caches.delete(CACHE);throw err}
-  await self.skipWaiting();
+  // Do not activate over an open lesson. Browser activates when previous clients close.
 })()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
-  const keys=await caches.keys();await Promise.all(keys.filter(k=>k!==CACHE&&(/^zvezda-app-\d/.test(k)||/^zvezda-v\d/.test(k))).map(k=>caches.delete(k)));await self.clients.claim();
+  const keys=await caches.keys();await Promise.all(keys.filter(k=>k!==CACHE&&k.startsWith(PREFIX)).map(k=>caches.delete(k)));await self.clients.claim();
 })()));
 self.addEventListener('message',e=>{if(e.data?.type==='ZVEZDA_VERSION'&&e.ports[0])e.ports[0].postMessage({version:VERSION})});
 self.addEventListener('fetch',e=>{

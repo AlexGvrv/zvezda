@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "examYear": 2027,
+  "status": "mixed_reference_author_training",
+  "notes": "ОГЭ/ЕГЭ и ВПР 5–8,10: параметры 2027 по опубликованным копиям. ВПР 4: 2026, до сверки. Авторская учебная оценка.",
+  "exams": [
+    {
+      "id": "oge",
+      "title": "ОГЭ",
+      "taskCount": 25,
+      "parts": [
+        {
+          "taskCount": 19
+        },
+        {
+          "taskCount": 6
+        }
+      ],
+      "maxRawScore": 31,
+      "source": "https://fipi.ru/oge/demoversii-specifikacii-kodifikatory",
+      "backup": "https://4ege.ru/gia-matematika/80634-demoversija-oge-2027-po-matematike.html",
+      "scoreStatus": "parameters_from_published_specification",
+      "totalTimeMinutes": 235,
+      "year": 2027
+    },
+    {
+      "id": "ege-base",
+      "title": "ЕГЭ база",
+      "taskCount": 21,
+      "parts": [
+        {
+          "taskCount": 21,
+          "timeMinutes": 180
+        }
+      ],
+      "maxRawScore": 21,
+      "source": "https://fipi.ru/ege/demoversii-specifikacii-kodifikatory",
+      "backup": "https://4ege.ru/matematika/80646-demoversii-ege-2027-po-matematike-v3.html",
+      "scoreStatus": "parameters_from_published_specification",
+      "totalTimeMinutes": 180,
+      "year": 2027
+    },
+    {
+      "id": "ege-profile",
+      "title": "ЕГЭ профиль",
+      "taskCount": 19,
+      "parts": [
+        {
+          "taskCount": 12
+        },
+        {
+          "taskCount": 7
+        }
+      ],
+      "maxRawScore": 32,
+      "source": "https://fipi.ru/ege/demoversii-specifikacii-kodifikatory",
+      "backup": "https://4ege.ru/matematika/80646-demoversii-ege-2027-po-matematike-v3.html",
+      "scoreStatus": "parameters_from_published_specification",
+      "totalTimeMinutes": 235,
+      "year": 2027
+    },
+    {
+      "id": "vpr-4",
+      "title": "ВПР 4",
+      "taskCount": 11,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 18,
+      "source": "https://vpr-ege.ru/z6/vpr2026-4kl-ma-opisanie.pdf",
+      "backup": "https://vpr-ege.ru/z6/vpr2026-4kl-ma-demo.pdf",
+      "scoreStatus": "pending_original_verification",
+      "totalTimeMinutes": 45,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2026
+    },
+    {
+      "id": "vpr-5",
+      "title": "ВПР 5",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 6,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 24,
+      "source": "https://fioco.ru/obraztsi_i_opisaniya_vpr",
+      "backup": "https://examlab.ru/vpr/vpr-2027-matematika-5-opisanie.pdf",
+      "scoreStatus": "parameters_from_published_description",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2027,
+      "trainingWritten": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "vpr-6",
+      "title": "ВПР 6",
+      "taskCount": 16,
+      "parts": [
+        {
+          "taskCount": 11,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 5,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 22,
+      "source": "https://fioco.ru/obraztsi_i_opisaniya_vpr",
+      "backup": "https://examlab.ru/vpr/vpr-2027-matematika-6-opisanie.pdf",
+      "scoreStatus": "parameters_from_published_description",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2027,
+      "trainingWritten": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "vpr-7",
+      "title": "ВПР 7 база",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 9,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 8,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 24,
+      "source": "https://fioco.ru/obraztsi_i_opisaniya_vpr",
+      "backup": "https://examlab.ru/vpr/vpr-2027-matematika-7-opisanie.pdf",
+      "scoreStatus": "parameters_from_published_description",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2027,
+      "trainingWritten": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "vpr-8",
+      "title": "ВПР 8 база",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 9,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 8,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 22,
+      "source": "https://fioco.ru/obraztsi_i_opisaniya_vpr",
+      "backup": "https://examlab.ru/vpr/vpr-2027-matematika-8-opisanie.pdf",
+      "scoreStatus": "parameters_from_published_description",
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2027,
+      "trainingWritten": [
+        4,
+        8,
+        9,
+        13,
+        17
+      ]
+    },
+    {
+      "id": "vpr-10",
+      "title": "ВПР 10",
+      "taskCount": 17,
+      "parts": [
+        {
+          "taskCount": 9,
+          "timeMinutes": 45
+        },
+        {
+          "taskCount": 8,
+          "timeMinutes": 45
+        }
+      ],
+      "maxRawScore": 22,
+      "source": "https://fioco.ru/obraztsi_i_opisaniya_vpr",
+      "backup": "https://examlab.ru/vpr/vpr-2027-matematika-10-opisanie.pdf",
+      "scoreStatus": "parameters_from_published_description",
+      "recommendedGradeRanges": [
+        {
+          "grade": 2,
+          "min": 0,
+          "max": 5
+        },
+        {
+          "grade": 3,
+          "min": 6,
+          "max": 11
+        },
+        {
+          "grade": 4,
+          "min": 12,
+          "max": 17
+        },
+        {
+          "grade": 5,
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "totalTimeMinutes": 90,
+      "timeNote": "Максимум на каждый урок, не единый непрерывный таймер",
+      "year": 2027,
+      "trainingWritten": [
+        7,
+        8,
+        9,
+        13,
+        17
+      ]
+    }
+  ]
+}

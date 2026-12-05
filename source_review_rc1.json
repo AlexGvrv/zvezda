@@ -1,0 +1,470 @@
+[
+  {
+    "file": "08_frp_matematika-1-4_27052025.pdf",
+    "grade": 1,
+    "course": "Математика",
+    "level": "primary",
+    "range": [
+      6,
+      7
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4140,
+    "mapped_rules": 7
+  },
+  {
+    "file": "08_frp_matematika-1-4_27052025.pdf",
+    "grade": 2,
+    "course": "Математика",
+    "level": "primary",
+    "range": [
+      8,
+      9
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4693,
+    "mapped_rules": 9
+  },
+  {
+    "file": "08_frp_matematika-1-4_27052025.pdf",
+    "grade": 3,
+    "course": "Математика",
+    "level": "primary",
+    "range": [
+      11,
+      13
+    ],
+    "pages_exist": true,
+    "extracted_chars": 6543,
+    "mapped_rules": 16
+  },
+  {
+    "file": "08_frp_matematika-1-4_27052025.pdf",
+    "grade": 4,
+    "course": "Математика",
+    "level": "primary",
+    "range": [
+      14,
+      16
+    ],
+    "pages_exist": true,
+    "extracted_chars": 6680,
+    "mapped_rules": 26
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 5,
+    "course": "Математика",
+    "level": "base",
+    "range": [
+      14,
+      15
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4512,
+    "mapped_rules": 34
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 6,
+    "course": "Математика",
+    "level": "base",
+    "range": [
+      15,
+      17
+    ],
+    "pages_exist": true,
+    "extracted_chars": 6920,
+    "mapped_rules": 37
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 7,
+    "course": "Алгебра",
+    "level": "base",
+    "range": [
+      41,
+      42
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4881,
+    "mapped_rules": 32
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 8,
+    "course": "Алгебра",
+    "level": "base",
+    "range": [
+      42,
+      43
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4334,
+    "mapped_rules": 19
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 9,
+    "course": "Алгебра",
+    "level": "base",
+    "range": [
+      43,
+      44
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4089,
+    "mapped_rules": 23
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 7,
+    "course": "Геометрия",
+    "level": "base",
+    "range": [
+      70,
+      71
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4595,
+    "mapped_rules": 16
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 8,
+    "course": "Геометрия",
+    "level": "base",
+    "range": [
+      71,
+      72
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4436,
+    "mapped_rules": 20
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 9,
+    "course": "Геометрия",
+    "level": "base",
+    "range": [
+      72,
+      72
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2199,
+    "mapped_rules": 14
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 7,
+    "course": "Вероятность и статистика",
+    "level": "base",
+    "range": [
+      92,
+      93
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4965,
+    "mapped_rules": 9
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 8,
+    "course": "Вероятность и статистика",
+    "level": "base",
+    "range": [
+      93,
+      93
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2382,
+    "mapped_rules": 9
+  },
+  {
+    "file": "05_frp_matematika-5-9-klassy_baza_17062025.pdf",
+    "grade": 9,
+    "course": "Вероятность и статистика",
+    "level": "base",
+    "range": [
+      93,
+      93
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2382,
+    "mapped_rules": 7
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 7,
+    "course": "Алгебра",
+    "level": "advanced",
+    "range": [
+      14,
+      15
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4352,
+    "mapped_rules": 33
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 8,
+    "course": "Алгебра",
+    "level": "advanced",
+    "range": [
+      15,
+      16
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4121,
+    "mapped_rules": 19
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 9,
+    "course": "Алгебра",
+    "level": "advanced",
+    "range": [
+      16,
+      18
+    ],
+    "pages_exist": true,
+    "extracted_chars": 6568,
+    "mapped_rules": 25
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 7,
+    "course": "Геометрия",
+    "level": "advanced",
+    "range": [
+      56,
+      57
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4229,
+    "mapped_rules": 16
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 8,
+    "course": "Геометрия",
+    "level": "advanced",
+    "range": [
+      57,
+      58
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4210,
+    "mapped_rules": 20
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 9,
+    "course": "Геометрия",
+    "level": "advanced",
+    "range": [
+      58,
+      59
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4501,
+    "mapped_rules": 14
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 7,
+    "course": "Вероятность и статистика",
+    "level": "advanced",
+    "range": [
+      83,
+      84
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4770,
+    "mapped_rules": 10
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 8,
+    "course": "Вероятность и статистика",
+    "level": "advanced",
+    "range": [
+      84,
+      84
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2247,
+    "mapped_rules": 11
+  },
+  {
+    "file": "06_frp_matematika-5-9-klassy_ugl_17062025.pdf",
+    "grade": 9,
+    "course": "Вероятность и статистика",
+    "level": "advanced",
+    "range": [
+      85,
+      85
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2424,
+    "mapped_rules": 7
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 10,
+    "course": "Алгебра и начала анализа",
+    "level": "base",
+    "range": [
+      15,
+      16
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4158,
+    "mapped_rules": 22
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 11,
+    "course": "Алгебра и начала анализа",
+    "level": "base",
+    "range": [
+      16,
+      17
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4262,
+    "mapped_rules": 19
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 10,
+    "course": "Геометрия",
+    "level": "base",
+    "range": [
+      32,
+      33
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4985,
+    "mapped_rules": 8
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 11,
+    "course": "Геометрия",
+    "level": "base",
+    "range": [
+      33,
+      34
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4885,
+    "mapped_rules": 9
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 10,
+    "course": "Вероятность и статистика",
+    "level": "base",
+    "range": [
+      57,
+      57
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2267,
+    "mapped_rules": 12
+  },
+  {
+    "file": "21_frp_matematika_10_11-klassy_baza_04062025.pdf",
+    "grade": 11,
+    "course": "Вероятность и статистика",
+    "level": "base",
+    "range": [
+      57,
+      57
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2267,
+    "mapped_rules": 3
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 10,
+    "course": "Алгебра и начала анализа",
+    "level": "advanced",
+    "range": [
+      15,
+      17
+    ],
+    "pages_exist": true,
+    "extracted_chars": 7120,
+    "mapped_rules": 27
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 11,
+    "course": "Алгебра и начала анализа",
+    "level": "advanced",
+    "range": [
+      17,
+      18
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4578,
+    "mapped_rules": 21
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 10,
+    "course": "Геометрия",
+    "level": "advanced",
+    "range": [
+      40,
+      41
+    ],
+    "pages_exist": true,
+    "extracted_chars": 5182,
+    "mapped_rules": 8
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 11,
+    "course": "Геометрия",
+    "level": "advanced",
+    "range": [
+      41,
+      42
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4963,
+    "mapped_rules": 9
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 10,
+    "course": "Вероятность и статистика",
+    "level": "advanced",
+    "range": [
+      72,
+      73
+    ],
+    "pages_exist": true,
+    "extracted_chars": 4971,
+    "mapped_rules": 13
+  },
+  {
+    "file": "25_frp_matematika_10_11_klassy_ugl_26062025.pdf",
+    "grade": 11,
+    "course": "Вероятность и статистика",
+    "level": "advanced",
+    "range": [
+      73,
+      73
+    ],
+    "pages_exist": true,
+    "extracted_chars": 2415,
+    "mapped_rules": 3
+  }
+]

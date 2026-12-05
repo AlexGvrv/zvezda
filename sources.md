@@ -122,3 +122,18 @@
 - MDN PWA: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation
 - WebLLM: https://webllm.mlc.ai/docs/user/api_reference.html
 Учебные источники и JSON-база не изменены.
+
+
+## RC1: сверка форматов
+ФИПИ — опубликованные спецификации 2027. Для ВПР использованы доступные копии описаний; первичный сайт не удалось открыть. ВПР 4 — редакция 2026.
+- ОГЭ (2027): https://fipi.ru/oge/demoversii-specifikacii-kodifikatory ; копия https://4ege.ru/gia-matematika/80634-demoversija-oge-2027-po-matematike.html
+- ЕГЭ база (2027): https://fipi.ru/ege/demoversii-specifikacii-kodifikatory ; копия https://4ege.ru/matematika/80646-demoversii-ege-2027-po-matematike-v3.html
+- ЕГЭ профиль (2027): https://fipi.ru/ege/demoversii-specifikacii-kodifikatory ; копия https://4ege.ru/matematika/80646-demoversii-ege-2027-po-matematike-v3.html
+- ВПР 4 (2026): https://vpr-ege.ru/z6/vpr2026-4kl-ma-opisanie.pdf ; копия https://vpr-ege.ru/z6/vpr2026-4kl-ma-demo.pdf
+- ВПР 5 (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-5-opisanie.pdf
+- ВПР 6 (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-6-opisanie.pdf
+- ВПР 7 база (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-7-opisanie.pdf
+- ВПР 8 база (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-8-opisanie.pdf
+- ВПР 10 (2027): https://fioco.ru/obraztsi_i_opisaniya_vpr ; копия https://examlab.ru/vpr/vpr-2027-matematika-10-opisanie.pdf
+
+Сверка ФРП и выборочных страниц: source_review_rc1.json.
