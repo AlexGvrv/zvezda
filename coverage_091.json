@@ -1,0 +1,77 @@
+{
+  "version": "0.9.1",
+  "previous": 210,
+  "total": 305,
+  "new_modules": 95,
+  "new_exercises": 942,
+  "modules_with_additional_variants": 45,
+  "curriculum_mapping": [
+    {
+      "grade": 1,
+      "previous_links_unique": 4,
+      "new_modules": 3,
+      "linked_unique": 7
+    },
+    {
+      "grade": 2,
+      "previous_links_unique": 6,
+      "new_modules": 3,
+      "linked_unique": 9
+    },
+    {
+      "grade": 3,
+      "previous_links_unique": 12,
+      "new_modules": 3,
+      "linked_unique": 15
+    },
+    {
+      "grade": 4,
+      "previous_links_unique": 22,
+      "new_modules": 3,
+      "linked_unique": 25
+    },
+    {
+      "grade": 5,
+      "previous_links_unique": 26,
+      "new_modules": 7,
+      "linked_unique": 33
+    },
+    {
+      "grade": 6,
+      "previous_links_unique": 29,
+      "new_modules": 6,
+      "linked_unique": 35
+    },
+    {
+      "grade": 7,
+      "previous_links_unique": 45,
+      "new_modules": 14,
+      "linked_unique": 59
+    },
+    {
+      "grade": 8,
+      "previous_links_unique": 37,
+      "new_modules": 13,
+      "linked_unique": 50
+    },
+    {
+      "grade": 9,
+      "previous_links_unique": 29,
+      "new_modules": 17,
+      "linked_unique": 46
+    },
+    {
+      "grade": 10,
+      "previous_links_unique": 32,
+      "new_modules": 16,
+      "linked_unique": 48
+    },
+    {
+      "grade": 11,
+      "previous_links_unique": 23,
+      "new_modules": 10,
+      "linked_unique": 33
+    }
+  ],
+  "note": "Число связанных тем не является долей освоенного содержания ФРП. Связь редакционная."
+}

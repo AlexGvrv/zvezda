@@ -1,5 +1,26 @@
-const CACHE='zvezda-v054-20261205-1';
-const ASSETS=['./index.html','./manifest.json','./icon-192.png','./icon-512.png','./curriculum_2025.json','./exam_2026.json','./source_index.json'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('zvezda-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).then(async r=>{if(r.ok){try{const c=await caches.open(CACHE);await c.put('./index.html',r.clone())}catch{}}return r}).catch(()=>caches.match('./index.html')));return}e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
+'use strict';
+const VERSION='0.9.7',CACHE='zvezda-app-'+VERSION;
+const CORE=['index.html','manifest.json','icon-192.png','icon-512.png'];
+const AUX=['curriculum_2025.json','exam_2026.json','source_index.json','knowledge_091.json','difficulty_091.json','dependencies_095.json'];
+const url=p=>new URL(p,self.registration.scope).href;
+const allowed=new Set([...CORE,...AUX].map(url));
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  try{
+    const responses=await Promise.all(CORE.map(async p=>{const r=await fetch(url(p),{cache:'reload'});if(!r.ok||r.redirected)throw Error('Missing '+p);if(p==='index.html'&&!(await r.clone().text()).includes('<meta name="zvezda-release" content="'+VERSION+'">'))throw Error('Release mismatch');return [url(p),r]}));
+    await Promise.all(responses.map(([u,r])=>cache.put(u,r)));
+  }catch(err){await caches.delete(CACHE);throw err}
+  await self.skipWaiting();
+})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  const keys=await caches.keys();await Promise.all(keys.filter(k=>k!==CACHE&&(/^zvezda-app-\d/.test(k)||/^zvezda-v\d/.test(k))).map(k=>caches.delete(k)));await self.clients.claim();
+})()));
+self.addEventListener('message',e=>{if(e.data?.type==='ZVEZDA_VERSION'&&e.ports[0])e.ports[0].postMessage({version:VERSION})});
+self.addEventListener('fetch',e=>{
+ const req=e.request;if(req.method!=='GET')return;let u=new URL(req.url);if(u.origin!==self.location.origin)return;
+ if(req.mode==='navigate'&&(u.pathname===new URL(self.registration.scope).pathname||u.pathname===new URL(url('index.html')).pathname)){
+  e.respondWith((async()=>{let c=await caches.open(CACHE);let hit=await c.match(url('index.html'));if(hit)return hit;try{return await fetch(req)}catch{return new Response('ЗВЕЗДА: открой приложение при подключении к интернету.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}})());return
+ }
+ if(!allowed.has(u.href))return;
+ e.respondWith((async()=>{let c=await caches.open(CACHE);let hit=await c.match(req);if(hit)return hit;try{const r=await fetch(req);if(r.ok&&!r.redirected){try{await c.put(req,r.clone())}catch{}}return r}catch{return new Response('',{status:503})}})());
+});
