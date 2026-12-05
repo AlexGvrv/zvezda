@@ -1,5 +1,5 @@
 {
-  "scope": "RC6 optional Qwen",
+  "scope": "RC10 ZVEZDA AI Beta (optional Qwen)",
   "external_runtime_dependencies": [
     {
       "name": "WebLLM",
