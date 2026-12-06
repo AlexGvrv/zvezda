@@ -1,0 +1,9 @@
+Inputs supplied by repository owner; source URLs:
+https://registry.npmjs.org/vosk-browser/-/vosk-browser-0.0.8.tgz
+https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip
+Original npm archive SHA256: fd16fc7e64c935d7a79cf07c8f67d84232b6485376a59144af8a234979a9a4b4
+Original npm archive SHA512: 75ff4cb82862ad418ac4fffee24f2d055ea124e89cf0845d257bfae3e113d147b909d74eccb6483621ce58291aefae600731c958db502a06986a44b415764824
+Original model ZIP SHA256: 961d5ff98a17f4aa6de69864d0aa71fa5bac682301d2b5d17a3f24c5c99a46d4
+Registry integrity could not be independently retrieved; hashes identify the supplied bytes only.
+Model repackaged as tar.gz with root model/; all model file bytes preserved. JS unmodified.
+Upstream license metadata: Apache-2.0 for both. Complete bundled dependency notices (including uuid, Kaldi and WASM dependencies) require verification before public redistribution.
