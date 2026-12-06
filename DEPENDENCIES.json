@@ -20,5 +20,12 @@
   ],
   "model_download_enabled": true,
   "cloud_inference": false,
-  "generated_text_displayed": false
+  "generated_text_displayed": false,
+  "voice_candidate": {
+    "library": "vosk-browser@0.0.8",
+    "model": "vosk-model-small-ru-0.22",
+    "license": "Apache-2.0 (upstream declarations; bundled dependencies pending review)",
+    "assets_bundled": true,
+    "runtime_download": "same-origin, bundled in this test build"
+  }
 }
