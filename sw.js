@@ -1,10 +1,10 @@
 'use strict';
-const VERSION='1.0.0-rc.13.3',PREFIX='zvezda-app-'+encodeURIComponent(self.registration.scope)+'-',CACHE=PREFIX+VERSION;
+const VERSION='1.0.0-rc.13.5',PREFIX='zvezda-app-'+encodeURIComponent(self.registration.scope)+'-',CACHE=PREFIX+VERSION;
 const CORE=['index.html','manifest.json','icon-192.png','icon-512.png'];
 const AUX=['curriculum_2025.json','exam_2026.json','source_index.json','knowledge_091.json','difficulty_091.json','dependencies_095.json'];
 const url=p=>new URL(p,self.registration.scope).href;
-const VOICE='zvezda-voice-rc13.3-'+encodeURIComponent(self.registration.scope),VOICE_FILES=new Set(['voice/assets.json','voice/model.tar.gz','voice/vosk.js','voice/model.part01.bin','voice/model.part02.bin','voice/model.part03.bin'].map(url));
-const allowed=new Set([...CORE,...AUX].map(url));
+const VOICE='zvezda-voice-rc13.3-'+encodeURIComponent(self.registration.scope),VOICE_FILES=new Set(['voice/assets.json','voice/model.tar.gz','voice/vosk.js','voice/model.part01.bin','voice/model.part02.bin','voice/model.part03.bin','vosk.js','model.part01.bin','model.part02.bin','model.part03.bin'].map(url));
+const allowed=new Set([...CORE,...AUX,...AUX.map(p=>'data/'+p)].map(url));
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   try{
