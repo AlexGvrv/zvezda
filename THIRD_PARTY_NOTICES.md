@@ -30,9 +30,11 @@ vosk-browser 0.0.8 (Apache-2.0; https://www.npmjs.com/package/vosk-browser), vos
 Локальная сборка Vosk `vosk-local.js`: изменён адаптер Embind без динамической генерации JS, проверенный архив передаётся в worker, распаковка в оперативной памяти. CSP без unsafe-eval сохранена. Исходная модель не изменена. См. voice/licenses/STAR-MODIFICATIONS.txt.
 
 
-## RC14 Aurora Voice — планируемые компоненты, пока не включены в данный архив
+## RC14 Aurora Voice — компоненты включены в тестовую сборку RC14.1
 - Независимый браузерный порт ArtemKo7v/silero-tts-js: MIT, https://github.com/ArtemKo7v/silero-tts-js
 - Silero TTS v5_cis_base: MIT (LICENSE_CIS), https://github.com/snakers4/silero-models
 - Silero Stress 1.5: MIT, https://github.com/snakers4/silero-stress
 - ONNX Runtime Web 1.20.1: MIT, https://github.com/microsoft/onnxruntime
 Внешние компоненты необходимо получить, сопоставить с оригиналами, сохранить их полные лицензии и проверить транзитивные зависимости до распространения. Этот список не заменяет оригинальные notices.
+
+RC14.1: оригинальные уведомления сохранены в файлах aurora-LICENSE*.txt и aurora-THIRD_PARTY_NOTICES.md. Модели извлечены из предоставленной автономной демонстрации; веса не изменены.

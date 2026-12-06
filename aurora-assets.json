@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "speaker": "ru_oksana",
+  "pitch": 0.85,
+  "files": {
+    "ort-wasm-simd-threaded.mjs": {
+      "bytes": 24618,
+      "sha256": "745eb7c0ce6f18a6aa521971b2877babc7ffb27eecb58ab3bc6e5ef4692672e8",
+      "parts": [
+        {
+          "file": "aurora-ort-wasm-simd-threaded.mjs",
+          "bytes": 24618,
+          "sha256": "745eb7c0ce6f18a6aa521971b2877babc7ffb27eecb58ab3bc6e5ef4692672e8"
+        }
+      ]
+    },
+    "ort-wasm-simd-threaded.wasm": {
+      "bytes": 11246032,
+      "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+      "parts": [
+        {
+          "file": "aurora-ort-wasm-simd-threaded.wasm",
+          "bytes": 11246032,
+          "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea"
+        }
+      ]
+    },
+    "predictor.onnx": {
+      "bytes": 3356527,
+      "sha256": "36f7314b851290f1679fcd4e9d368fee86a54c81143cd9a2af9026e35daeb599",
+      "parts": [
+        {
+          "file": "aurora-predictor.onnx",
+          "bytes": 3356527,
+          "sha256": "36f7314b851290f1679fcd4e9d368fee86a54c81143cd9a2af9026e35daeb599"
+        }
+      ]
+    },
+    "acoustic.onnx": {
+      "bytes": 23291891,
+      "sha256": "808c31555b90c49eb3770f656840e095b6251c28e5616255ef4629e7ecd49ced",
+      "parts": [
+        {
+          "file": "aurora-acoustic.onnx.01.bin",
+          "bytes": 16777216,
+          "sha256": "f15e9c443435c38ba506c94c26192dceea47cc200882a648562f02d1f33a498e"
+        },
+        {
+          "file": "aurora-acoustic.onnx.02.bin",
+          "bytes": 6514675,
+          "sha256": "04e8b44a7ca12ad7e70abb3622ba3e60c37eba3eaabe76b1ccf8f3c1e6ab46c7"
+        }
+      ]
+    },
+    "vocoder.onnx": {
+      "bytes": 29336232,
+      "sha256": "8d653d0f34c0a070096f1137d8e29818e31565b1ddbdcdda5c56115ddcacf859",
+      "parts": [
+        {
+          "file": "aurora-vocoder.onnx.01.bin",
+          "bytes": 16777216,
+          "sha256": "26e061e1c6331065a45b7361dcb925984ad665d0fc6a5d7ed3f85f4a32d4f977"
+        },
+        {
+          "file": "aurora-vocoder.onnx.02.bin",
+          "bytes": 12559016,
+          "sha256": "c45712d7c0cc12c727d5604456661c2b2d635a24b73452fc2695127544b1cbdd"
+        }
+      ]
+    },
+    "bert.onnx": {
+      "bytes": 32086026,
+      "sha256": "05da9d111171bca9cce50e4091729271458fae108bc38ac7ff1d1840009c73f1",
+      "parts": [
+        {
+          "file": "aurora-bert.onnx.01.bin",
+          "bytes": 16777216,
+          "sha256": "11ac6cc896be6e6d6addd98e957159fbf05240776d4ee6307d4dc746dad27e3a"
+        },
+        {
+          "file": "aurora-bert.onnx.02.bin",
+          "bytes": 15308810,
+          "sha256": "78e3911ab138ca7ee68879a211a64a0d7941f0ee0d70450f8aafb63d1cb90887"
+        }
+      ]
+    },
+    "stress.json": {
+      "bytes": 5972369,
+      "sha256": "9d33f24f7d3f32d829bb0ad4a6ed84f8da73a707aefb547df1b7aad39785ea18",
+      "parts": [
+        {
+          "file": "aurora-stress.json",
+          "bytes": 5972369,
+          "sha256": "9d33f24f7d3f32d829bb0ad4a6ed84f8da73a707aefb547df1b7aad39785ea18"
+        }
+      ]
+    },
+    "stress.bin": {
+      "bytes": 2811128,
+      "sha256": "377e383e6467d8d5230fe198ee6cfea50237a75a591323ad39c62c72e292b8c9",
+      "parts": [
+        {
+          "file": "aurora-stress.bin",
+          "bytes": 2811128,
+          "sha256": "377e383e6467d8d5230fe198ee6cfea50237a75a591323ad39c62c72e292b8c9"
+        }
+      ]
+    },
+    "tts-meta.json": {
+      "bytes": 2713,
+      "sha256": "751c04f816ee3393bee7df91ae134e2dfe339834bdc7d79490f5aff62570a49f",
+      "parts": [
+        {
+          "file": "aurora-tts-meta.json",
+          "bytes": 2713,
+          "sha256": "751c04f816ee3393bee7df91ae134e2dfe339834bdc7d79490f5aff62570a49f"
+        }
+      ]
+    },
+    "ort.wasm.min.js": {
+      "bytes": 49026,
+      "sha256": "e66568724f8848e57cc2a56e4bea3a5b86ce3ff81b2da11eac8ed7ab02b27bd4",
+      "parts": [
+        {
+          "file": "aurora-ort.wasm.min.js",
+          "bytes": 49026,
+          "sha256": "e66568724f8848e57cc2a56e4bea3a5b86ce3ff81b2da11eac8ed7ab02b27bd4"
+        }
+      ]
+    },
+    "numbers.js": {
+      "bytes": 30742,
+      "sha256": "a8ea57097abcfe2af38e760caf208bd1f8b5d11030ccc1ed0461d445d3070fc9",
+      "parts": [
+        {
+          "file": "aurora-numbers.js",
+          "bytes": 30742,
+          "sha256": "a8ea57097abcfe2af38e760caf208bd1f8b5d11030ccc1ed0461d445d3070fc9"
+        }
+      ]
+    },
+    "text.js": {
+      "bytes": 7842,
+      "sha256": "1eeddcc98c7d20669513536e086573911eb5a9cfa46017b92c0e150c5e336254",
+      "parts": [
+        {
+          "file": "aurora-text.js",
+          "bytes": 7842,
+          "sha256": "1eeddcc98c7d20669513536e086573911eb5a9cfa46017b92c0e150c5e336254"
+        }
+      ]
+    },
+    "stress.js": {
+      "bytes": 16624,
+      "sha256": "15a0f8d9ddceb0e6aa62569b786e3b60b29020e005c3844489c1b83e42b8d81b",
+      "parts": [
+        {
+          "file": "aurora-stress.js",
+          "bytes": 16624,
+          "sha256": "15a0f8d9ddceb0e6aa62569b786e3b60b29020e005c3844489c1b83e42b8d81b"
+        }
+      ]
+    },
+    "tts.js": {
+      "bytes": 3768,
+      "sha256": "b80d4465fc7b29e5bf7d9c402dd42e6c680047707f7a77ca11b79ccabb72b32b",
+      "parts": [
+        {
+          "file": "aurora-tts.js",
+          "bytes": 3768,
+          "sha256": "b80d4465fc7b29e5bf7d9c402dd42e6c680047707f7a77ca11b79ccabb72b32b"
+        }
+      ]
+    }
+  }
+}
