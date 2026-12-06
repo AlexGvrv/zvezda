@@ -1,1 +1,25 @@
-{"id":"./","name":"ЗВЕЗДА 1.0","short_name":"ЗВЕЗДА 1.0","lang":"ru","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#edf0ff","theme_color":"#f0e9ff","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{
+  "id": "./",
+  "name": "ЗВЕЗДА",
+  "short_name": "ЗВЕЗДА",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf0ff",
+  "theme_color": "#f0e9ff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
