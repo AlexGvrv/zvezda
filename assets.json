@@ -1,0 +1,23 @@
+{
+  "version": "vosk-browser-0.0.8/ru-0.22",
+  "model_bytes": 46224959,
+  "model_sha256": "531f06a4111b8d5db09c12de4ef716ad47e0ed96310ff29aad688971706febfe",
+  "script_sri": "sha256-KVBFFVJul09MsFPPCIEcTeX7KnQAfApalX21DqqNXQw=",
+  "parts": [
+    {
+      "file": "model.part01.bin",
+      "bytes": 16000000,
+      "sha256": "ce682671415f9a6ad3115ddb7bbf604514519f50892b7b424186754de443aefc"
+    },
+    {
+      "file": "model.part02.bin",
+      "bytes": 16000000,
+      "sha256": "018c06be7a8c9c29622c563afbe231a0fb3fa66c056114ff01f45d165034bafe"
+    },
+    {
+      "file": "model.part03.bin",
+      "bytes": 14224959,
+      "sha256": "61be9c639ea3027e7a2818f9bc33357758d4b18545099fae201bace31aa96f68"
+    }
+  ]
+}
