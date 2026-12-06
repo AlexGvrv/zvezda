@@ -1,31 +1,34 @@
 {
-  "scope": "RC10 ZVEZDA AI Beta (optional Qwen)",
-  "external_runtime_dependencies": [
+  "release": "2.0.0-global.1",
+  "external_runtime_dependencies": [],
+  "voice_assets": "same-origin",
+  "components": [
     {
-      "name": "WebLLM",
-      "version": "0.2.83",
-      "license": "Apache-2.0",
-      "url": "https://esm.run/@mlc-ai/web-llm@0.2.83"
+      "name": "vosk-browser",
+      "version": "0.0.8",
+      "license": "Apache-2.0"
     },
     {
-      "name": "Qwen2.5-1.5B-Instruct",
-      "license": "Apache-2.0 (base model)",
-      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+      "name": "vosk-model-small-ru-0.22",
+      "license": "Apache-2.0"
     },
     {
-      "name": "MLC quantization",
-      "url": "https://huggingface.co/mlc-ai/Qwen2.5-1.5B-Instruct-q4f16_1-MLC",
-      "license_note": "Derived from Apache-2.0 base; separate license tag absent; review provenance and notices before final release"
+      "name": "silero-tts-js",
+      "license": "MIT"
+    },
+    {
+      "name": "Silero TTS v5_cis_base",
+      "license": "MIT (LICENSE_CIS)"
+    },
+    {
+      "name": "Silero Stress 1.5",
+      "license": "MIT"
+    },
+    {
+      "name": "ONNX Runtime Web",
+      "version": "1.20.1",
+      "license": "MIT"
     }
   ],
-  "model_download_enabled": true,
-  "cloud_inference": false,
-  "generated_text_displayed": false,
-  "voice_candidate": {
-    "library": "vosk-browser@0.0.8",
-    "model": "vosk-model-small-ru-0.22",
-    "license": "Apache-2.0 (upstream declarations; bundled dependencies pending review)",
-    "assets_bundled": true,
-    "runtime_download": "same-origin, bundled in this test build"
-  }
+  "cloud_inference": false
 }
